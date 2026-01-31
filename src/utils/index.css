@@ -1,0 +1,40 @@
+.btn {
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button: Purple */
+.primary {
+  background-color: #7C4DFF; /* Medium purple */
+  font-weight: bold;
+  font-size: 16px;
+  color: #FFFFFF;
+  width: 80px;
+  height: 40px;
+  box-shadow: 0 4px 12px rgba(124,77,255,0.4);
+}
+
+.primary:hover {
+  background-color: #5E35B1; /* Darker purple on hover */
+  box-shadow: 0 6px 16px rgba(124,77,255,0.6);
+}
+
+/* Secondary Button: Soft Lavender */
+.secondary {
+  background-color: #D3C0F7; /* Soft lavender */
+  width: 60px;
+  height: 28px;
+  color: #5C3D99;
+  font-size: 12px;
+  border: 1px solid #B39DDB;
+  box-shadow: 0 2px 6px rgba(179,157,219,0.3);
+}
+
+.secondary:hover {
+  background-color: #B39DDB;
+  color: #FFFFFF;
+  border: 1px solid #7C4DFF;
+  box-shadow: 0 4px 12px rgba(179,157,219,0.5);
+}

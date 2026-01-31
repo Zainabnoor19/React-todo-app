@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #F5F3FF; /* Very light lavender */
+  font-family: 'Arial', sans-serif;
+}
+
+h1 {
+  color: #5C3D99; /* Deep purple heading */
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Input box */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.input-box input {
+  width: 260px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #D3C0F7; /* soft purple border */
+  font-size: 16px;
+  background-color: #FFFFFF; /* white input */
+  color: #5C3D99; /* text purple */
+}
+
+.input-box input::placeholder {
+  color: #A28FD0; /* muted lavender placeholder */
+}
+
+/* Cards container */
+.todo-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Single card */
+.todo-card {
+  background: #EDE6FF; /* light lavender card */
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(92,61,153,0.3); /* soft purple shadow */
+  font-size: 16px;
+  color: #5C3D99;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.todo-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(92,61,153,0.5);
+}
+
+.card-btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-top: 15px;
+}
